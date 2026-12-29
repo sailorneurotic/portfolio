@@ -690,10 +690,10 @@ body{margin:0;background:#140a38}
 <sc-if value="{{isProj}}" hint-show="false"><article class="v2-proj">
 <i class="v2-big cv-{{cur.key}}" role="img" aria-label="Cover: {{cur.title}}"></i>
 <div class="v2-ptxt"><p class="v2-pk">File {{cur.no}} &nbsp;/&nbsp; {{cur.brand}} &nbsp;/&nbsp; {{cur.type}}</p><h2>{{cur.title}}</h2><p class="v2-what">{{cur.what}}</p><p class="v2-move">{{cur.move}}</p>
-<div class="v2-acts"><a class="v2-btn v2-primary" href="#">Read the case</a><button class="v2-btn" onClick="{{left}}">&#8249; Previous</button><button class="v2-btn" onClick="{{right}}">Next &#8250;</button></div></div>
+<div class="v2-acts"><button class="v2-btn" onClick="{{left}}">&#8249; Previous</button><button class="v2-btn" onClick="{{right}}">Next &#8250;</button></div></div>
 </article></sc-if>
 </div>
-<nav class="v2-foot" aria-label="Screen"><sc-if value="{{isProj}}" hint-show="false"><button class="v2-back" onClick="{{home}}">&#8249; All files</button></sc-if><sc-if value="{{autoNote}}" hint-show="false"><span class="v2-note">Quick mode is on to keep things smooth on this device.</span></sc-if><span class="v2-count" aria-live="polite">{{seenTxt}}</span><span class="v2-pips" aria-hidden="true"><sc-for list="{{files}}" as="k" hint-placeholder-count="3"><i class="{{k.on}} {{k.seen}}" style="--c: {{k.bg}}"></i></sc-for></span><span class="v2-keys">Arrow keys and Enter work too</span><a class="v2-soft {{copiedCls}}" href="mailto:{{email}}" onClick="{{copyMail}}" aria-live="polite">{{ctaTxt}}</a><button class="v2-quick" role="switch" aria-checked="{{quickOn}}" onClick="{{toggleQuick}}"><i aria-hidden="true"></i>Quick mode</button></nav>
+<nav class="v2-foot" aria-label="Screen"><sc-if value="{{isProj}}" hint-show="false"><button class="v2-back" onClick="{{home}}">&#8249; All files</button></sc-if><sc-if value="{{autoNote}}" hint-show="false"><span class="v2-note">Quick mode is on to keep things smooth on this device.</span></sc-if><span class="v2-count" aria-live="polite">{{seenTxt}}</span><span class="v2-pips" aria-hidden="true"><sc-for list="{{files}}" as="k" hint-placeholder-count="3"><i class="{{k.on}} {{k.seen}}" style="--c: {{k.bg}}"></i></sc-for></span><a class="v2-soft {{copiedCls}}" href="mailto:{{email}}" onClick="{{copyMail}}" aria-live="polite">{{ctaTxt}}</a><button class="v2-quick" role="switch" aria-checked="{{quickOn}}" onClick="{{toggleQuick}}"><i aria-hidden="true"></i>Quick mode</button></nav>
 </main>
 
 </div>
